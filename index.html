@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Valentine ♥</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== FLOATING HEARTS CANVAS ========== -->
+  <canvas id="heartsCanvas"></canvas>
+
+  <!-- ========== MUSIC TOGGLE ========== -->
+  <button class="music-btn" id="musicBtn" title="Toggle Music">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Music</span>
+  </button>
+  <!-- Hidden audio element — swap src for a real audio file if desired -->
+  <audio id="bgMusic" loop>
+    <source src="audio/Wema_-_Nk_Njoroge_ft_Fedora__Official_Lyrics_Video_(256k).mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-petals"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">A message for you</p>
+      <h1 class="hero-title">
+        <span class="line reveal delay-1">You are my</span>
+        <span class="line italic reveal delay-2">greatest</span>
+        <span class="line reveal delay-3">love story.</span>
+      </h1>
+      <p class="hero-sub reveal delay-4">
+      Happy Valentine's Day, my love./ my kaspeshio..
+      </p>
+      <a href="#letter" class="hero-cta reveal delay-5">
+        <span>Read my letter</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+    <div class="hero-heart-glow"></div>
+    <div class="scroll-hint">scroll ↓</div>
+  </section>
+
+  <!-- ========== LOVE LETTER SECTION ========== -->
+  <section class="letter-section" id="letter">
+    <div class="letter-envelope reveal">
+      <div class="envelope-flap"></div>
+      <div class="letter-card">
+        <p class="letter-date">February 14th</p>
+        <h2 class="letter-heading">My Dearest,</h2>
+        <p>
+          There are a thousand ways I could try to describe what you mean to me,
+          and none of them would ever be enough. You are the warmth that greets me
+          in the morning, the laughter that fills the silence, the hand I reach for
+          in the dark.
+        </p>
+        <p>
+          Loving you has taught me what it means to feel truly at home  not in a
+          place, but in a person. You are my favourite chapter, my softest landing,
+          my most beautiful adventure.
+        </p>
+        <p>
+          Today, and every day, I choose you. All of you  your dreams, your quirks,
+          your storms, your magic.
+        </p>
+        <p class="letter-sign">Forever yours, with all my heart. ♥</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PHOTO GALLERY SECTION ========== -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-tag">Our moments</span>
+      <h2>A gallery of <em>us</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <!-- Gallery items — replace the gradient placeholders with <img src="…"> tags -->
+      <div class="gallery-item tall reveal" data-tilt>
+     <img src ="image/Mariel.jpg" alt="First photo"style="width:100%;height:100%;object-fit:cover;"></img>
+        <div class="gallery-overlay"><p>The beginning of everything</p></div>
+      </div>
+      <div class="gallery-item reveal delay-1" data-tilt>
+        <img src ="image/Mariel 2.jpg" alt="Second photo"style="width:100%;height:100%;object-fit:cover;"></img>
+        <div class="gallery-overlay"><p>Laughing until our sides hurt</p></div>
+      </div>
+      <div class="gallery-item reveal delay-2" data-tilt>
+                <img src ="image/pi 1.jpg" alt="Third photo"style="width:100%;height:100%;object-fit:cover;"></img>
+
+        <div class="gallery-overlay"><p>That golden afternoon</p></div>
+      </div>
+      <div class="gallery-item wide reveal delay-1" data-tilt>
+                <img src ="image/IMG-20260415-WA0005.jpg" alt="Forth photo"style="width:100%;height:100%;object-fit:cover;"></img>
+
+        <div class="gallery-overlay"><p>Adventures we'll always remember</p></div>
+      </div>
+      <div class="gallery-item reveal delay-3" data-tilt>
+                           <img src ="image/pi 13.jpg" alt="five photo"style="width:100%;height:100%;object-fit:cover;"></img>
+
+        <div class="gallery-overlay"><p>Just you and your smile /p></div>
+      </div>
+     
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CAROUSEL / SLIDESHOW SECTION ========== -->
+  <section class="carousel-section" id="memories">
+    <div class="section-header reveal">
+      <span class="section-tag">Slideshow</span>
+      <h2>Moments in <em>time</em></h2>
+    </div>
+    <div class="carousel-wrapper reveal">
+      <div class="carousel-track" id="carouselTrack">
+        <!-- Slides — swap placeholders for real images -->
+        <div class="slide active">
+          <div class="slide-img s1"></div>
+          <div class="slide-caption">
+            <h3>Where it all began</h3>
+            <p>The moment I knew you were the one.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img s2"></div>
+          <div class="slide-caption">
+            <h3>Our favourite place</h3>
+            <p>Every corner of this world is better with you.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img s3"></div>
+          <div class="slide-caption">
+            <h3>Dancing in the rain</h3>
+            <p>You make even the storms feel romantic.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img s4"></div>
+          <div class="slide-caption">
+            <h3>My best friend/lover</h3>
+            <p>These are the moments I treasure most.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Nav -->
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Previous">&#8592;</button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Next">&#8594;</button>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- ========== REASONS I LOVE YOU SECTION ========== -->
+  <section class="reasons-section" id="reasons">
+    <div class="section-header reveal">
+      <span class="section-tag">From my heart</span>
+      <h2>Reasons I love <em>you</em></h2>
+    </div>
+    <div class="reasons-grid">
+      <div class="reason-card reveal" data-delay="0">
+        <div class="reason-icon">✦</div>
+        <p>The way your eyes light up when you talk about something you love.</p>
+      </div>
+      <div class="reason-card reveal" data-delay="100">
+        <div class="reason-icon">✦</div>
+        <p>How you make every ordinary moment feel like magic.</p>
+      </div>
+      <div class="reason-card reveal" data-delay="200">
+        <div class="reason-icon">✦</div>
+        <p>Your laugh  the sound that instantly makes the world better.</p>
+      </div>
+      <div class="reason-card reveal" data-delay="300">
+        <div class="reason-icon">✦</div>
+        <p>The kindness you show to everyone around you, effortlessly.</p>
+      </div>
+      <div class="reason-card reveal" data-delay="400">
+        <div class="reason-icon">✦</div>
+        <p>The way you hold space for me  no judgement, only warmth.</p>
+      </div>
+      <div class="reason-card reveal" data-delay="500">
+        <div class="reason-icon">✦</div>
+        <p>That you chose me, again and again, every single day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VALENTINE CTA SECTION ========== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-inner reveal">
+      <h2 class="cta-title">Will you be my<br /><em>Valentine?</em></h2>
+      <div class="cta-buttons">
+        <button class="btn-yes" id="btnYes">Yes! 💕</button>
+        <button class="btn-no" id="btnNo">No</button>
+      </div>
+      <p class="cta-response" id="ctaResponse"></p>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-heart">♥</div>
+    <p class="footer-text">Made with infinite love, just for you.</p>
+    <p class="footer-sub">Happy Valentine's Day  today, tomorrow, always.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
